@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Bootstrap 4, from LayoutIt!</title>
+
+    <meta name="description" content="Source code generated using layoutit.com">
+    <meta name="author" content="LayoutIt!">
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+tr:hover {
+  background-color: yellow;
+
+}
+
+tr{
+  cursor: pointer;
+  font-weight:bold;
+}
+</style>
+
+  </head>
+  <body>
+
+    <div class="container-fluid">
+<br>
+   <br>
+   <br>
+      <div class="row">
+<div class="col-md-1">
+        </div>
+    <div class="col-md-11">
+      <div class="page-header">
+        <h1>
+          Application d'evoie d'invitations au clients
+        </h1>
+      </div>
+    </div>
+
+  </div>
+   <br>
+   <br>
+   <br>
+
+	<div class="row">
+		<div class="col-md-12">
+			<div class="row">
+        <div class="col-md-1">
+        </div>
+				<div class="col-md-5">
+          <!-- Paneau parametres -->
+          <h3>Parametres</h3>
+          <div class="form-group">
+            <label for="exampleInputEmail1">Code d'evenement</label>
+            <input type="email" class="form-control" id="event_code" aria-describedby="emailHelp" placeholder="Code d'evenement">
+            <small id="emailHelp" class="form-text text-muted">Entrez le code de l'evenement ici.</small>
+          </div>
+          <h3>Tags</h3>
+
+          <table class="table table-bordered" id="table">
+    <thead>
+      <tr>
+        <th>Tag</th>
+        <th>signification</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr id="nom_client" >
+        <td >!!nom!!</td>
+        <td>Nom du client</td>
+        
+      </tr>
+      <tr id="prenom_client" >
+        <td >!!prenom!!</td>
+        <td>Prénom de client</td>
+        
+      </tr>
+
+       <tr id="nom_dealer" >
+        <td >!!nom dealer!!</td>
+        <td>Nom de dealer</td>
+        
+      </tr>
+      <tr id="date_event" >
+        <td >!!date evenement!!</td>
+        <td>Date de l'evenement a venir</td>
+        
+      </tr>
+     
+      <tr id="adress_dealer" >
+        <td >!!adresse dealer!!</td>
+        <td>Adresse de dealer</td>
+        
+      </tr>
+
+      <tr id="site_dealer" >
+        <td >!!site dealer!!</td>
+        <td>URL du dealer</td>
+        
+      </tr>
+    </tbody>
+  </table>
+
+        
+
+				</div>
+				<div class="col-md-5">
+
+          <!-- Paneau parametres -->
+          <h3>body</h3>
+
+          <form role="form" id="form_body" action="actions/get_contacts.php">
+            
+            <div class="form-group">
+              <label for="comment">Body:</label>
+              <textarea class="form-control" rows="5" id="message"></textarea>
+            </div>
+            <input type="hidden" name="cal_event_id" value="" id="hcal_event">
+            
+            <button type="submit" class="btn btn-primary" id="submit_button">
+              Submit
+            </button>
+          </form>
+        </div>
+        <div class="col-md-1">
+        </div>
+			</div>
+		</div>
+	</div>
+
+</div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
